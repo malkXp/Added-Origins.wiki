@@ -83,7 +83,7 @@ V1.5.0 The First released size change
 -Changed attributes and powers to make the size difference work. (no longer requiring extraorigins but still requires pehkui)
 
 
-
+-----------------------------------------------------------
 Upcoming Update V1.6.3A
 
 -Might add 2-3 new origins
@@ -91,11 +91,23 @@ Upcoming Update V1.6.3A
 -will add new powers
 
 -Possibly another size change
+-----------------------------------------------------------
 
-
-
+-----------------------------------------------------------
 Upcoming Update V1.6.3B
 
--will change some powers to work (E.X. Make power `"icysubstance"` Work
+**-will change some powers to work (E.X. Make power `"icysubstance"` Work** Canceled
+
 
 -might change some attributes
+-----------------------------------------------------------
+
+
+V2.0.0 - Overhaul update
+
+-added 29 new powers
+-added 3 new origins
+-rebalanced almost everything
+-bug fixes
+
+-Discord server created [Discord Server](https://discord.gg/BEfmVEdXM5)
