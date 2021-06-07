@@ -16,3 +16,9 @@ List of all current origins
 -Endermite - Teleporting/Transport type origin
 
 -Megalodon - Swimming/Transport type origin
+
+-Lakor Healer - Healer type origins
+
+-Rat - Food type origin
+
+-Necromancer - Battle type origin
